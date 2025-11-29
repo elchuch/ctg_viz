@@ -1,0 +1,72 @@
+# -----------------------------------------
+# Python
+# -----------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+#DATA
+*.csv
+*.egg-info/
+
+# Byte-compiled / optimized / DLL files
+*.pyo
+*.pyd
+*.dll
+*.so
+
+# -----------------------------------------
+# Virtual environments
+# -----------------------------------------
+venv/
+.venv/
+ENV/
+env/
+*env/
+
+# -----------------------------------------
+# Package build artifacts
+# -----------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# -----------------------------------------
+# pytest
+# -----------------------------------------
+.pytest_cache/
+.cache/
+
+# pytest artifact files
+.coverage
+htmlcov/
+coverage.xml
+
+# -----------------------------------------
+# Jupyter
+# -----------------------------------------
+.ipynb_checkpoints/
+
+# -----------------------------------------
+# IDEs
+# -----------------------------------------
+# VSCode
+.vscode/
+
+
+
+# -----------------------------------------
+# OS generated files
+# -----------------------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------------------
+# Local configs (optional)
+# -----------------------------------------
+*.env
+.venv.*
